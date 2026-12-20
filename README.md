@@ -35,3 +35,15 @@ the contracts from source and compare them with the code on chain.
 | Verification | The Launcher and the token can be rebuilt from source, and any address can be checked against them |
 
 Orelyx runs on Robinhood Chain mainnet (4663).
+
+## Repositories
+
+The app itself is not public. These repositories hold everything that you can read, run and check.
+
+| Repository | What it holds |
+| :--- | :--- |
+| [contracts](https://github.com/Orelyx-apps/contracts) | The Launcher and token sources, their artifacts and a script that rebuilds the bytecode |
+| [api](https://github.com/Orelyx-apps/api) | The public read API: coins, pools, candles, the Launcher and health |
+| [docs](https://github.com/Orelyx-apps/docs) | How each part of Orelyx works |
+| [interfaces](https://github.com/Orelyx-apps/interfaces) | The ABIs and the contract addresses, as JSON and typed constants |
+| [verify](https://github.com/Orelyx-apps/verify) | Checks that an address is the Launcher or a coin it launched |
