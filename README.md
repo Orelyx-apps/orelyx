@@ -22,3 +22,16 @@ Orelyx is a memecoin launchpad on Robinhood Chain. Anyone can launch a coin with
 creates its Uniswap v4 pool and puts the whole supply of 1,000,000,000 tokens into it. The liquidity is held by the Orelyx
 Launcher, which has no owner and no way to take it out. Orelyx never holds your funds or your keys, and anyone can rebuild
 the contracts from source and compare them with the code on chain.
+
+## How Orelyx works
+
+| Part | What it does |
+| :--- | :--- |
+| Launch | One transaction deploys the token, creates the ETH pool, locks the whole supply as liquidity and can include the creator's first buy of up to 1 ETH |
+| Trading fee | 0.9% on every swap in an Orelyx pool: 85% to the creator of the coin, 15% to Orelyx |
+| Anti-sniper | For the first 6 seconds after a launch every swap except the creator's first buy pays a 99% fee |
+| Locked liquidity | The Launcher owns every position and has no code that removes liquidity or changes a fee |
+| Market | Live prices, candles, trades and holders of every Orelyx coin, and of the busiest pools of the network |
+| Verification | The Launcher and the token can be rebuilt from source, and any address can be checked against them |
+
+Orelyx runs on Robinhood Chain mainnet (4663).
